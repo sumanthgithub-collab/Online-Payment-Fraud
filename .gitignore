@@ -1,0 +1,32 @@
+# Large datasets
+*.csv
+*.zip
+*.pkl
+*.h5
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# RAG - ChromaDB (generated, don't commit)
+rag/chroma_db/
+rag/__pycache__/
+
+# Node
+node_modules/
+fraud-dashboard/dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

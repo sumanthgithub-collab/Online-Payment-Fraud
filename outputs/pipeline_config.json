@@ -1,0 +1,31 @@
+{
+  "best_model": "Decision Tree",
+  "final_threshold": 0.87,
+  "features": [
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "type_encoded",
+    "hour_sin",
+    "hour_cos",
+    "day_sin",
+    "day_cos",
+    "is_late_night",
+    "orig_balance_error",
+    "dest_balance_error",
+    "orig_zeroed_out",
+    "dest_unchanged",
+    "log_amount",
+    "is_round_amount",
+    "amount_to_balance_ratio",
+    "tx_count_so_far",
+    "amount_deviation_ratio",
+    "is_3x_deviation",
+    "dest_received_count",
+    "dest_is_merchant"
+  ],
+  "scale_pos_weight": 413.5636529958835,
+  "seed": 42
+}

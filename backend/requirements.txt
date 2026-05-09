@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pandas
+numpy
+pydantic
+joblib
+lightgbm
+scikit-learn
+python-multipart
+shap
+groq
+python-dotenv
+chromadb
+langchain
+langchain-community
+langchain-huggingface
+sentence-transformers
